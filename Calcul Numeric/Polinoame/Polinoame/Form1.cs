@@ -89,7 +89,17 @@ namespace Polinoame
         //
         // Newton
         //
-        private void NewtonRadical3_Click(object sender, EventArgs e) { }
+        private void NewtonRadical3_Click(object sender, EventArgs e)
+        {
+            polinom = new PolinomulLuiNewton(4, [1, 1.1M, 1.3M, 1.5M, 1.6M], [1, 1.032M, 1.091M, 1.145M, 1.17M]);
+            polinom.CalcularePuncte();
+
+            DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Green, 3), polinom.u, polinom.F[1]);
+            DeseneazaGrafic(new Pen(Color.Red, 3), polinom.u, polinom.F[2]);
+            DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.F[3]);
+            DeseneazaGrafic(new Pen(Color.Black, 3), polinom.u, polinom.F[4]);
+        }
         private void NewtonAleatoriu_Click(object sender, EventArgs e) { }
 
         //
