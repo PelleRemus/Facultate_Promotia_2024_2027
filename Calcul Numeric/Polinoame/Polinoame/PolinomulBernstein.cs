@@ -26,16 +26,21 @@ public class PolinomulBernstein : Polinom
             fact[i] = fact[i - 1] * i;
         }
 
-        // initializam F[0] pentru a nu avea erori in cod
-        F[0] = new decimal[nrPuncte];
         // i reprezinta gradul polinomului; trecem prin fiecare dintre acestea pentru a le calcula
-        for (int i = 1; i <= n; i++)
+        for (int i = 0; i <= n; i++)
         {
             F[i] = new decimal[nrPuncte]; // initializare
 
             // Calculam valorile tuturor punctelor, iterand cu j
             for (int j = 0; j < nrPuncte; j++)
-            { 
+            {
+                // Cand i este 0, initializam pur si simplu cu 1, pentru a nu avea erori in cod
+                if (i == 0)
+                {
+                    F[i][j] = 1;
+                    continue;
+                }
+
                 decimal sum = 0; // Suma aceea mare din formula
                 for (int k = 0; k <= i; k++)
                 {
