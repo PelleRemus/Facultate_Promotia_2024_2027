@@ -109,8 +109,9 @@ namespace Polinoame
         {
             polinom = new PolinomulHermite(0, [(decimal)Math.PI / 6, (decimal)Math.PI / 2],
                         [1M / 2, 1], [(decimal)Math.Sqrt(3) / 2, 0]);
-
             polinom.CalcularePuncte();
+
+            DeseneazaSchita();
             DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.F[0]);
         }
         private void HermiteRadical_Click(object sender, EventArgs e) { }
@@ -122,12 +123,13 @@ namespace Polinoame
         {
             polinom = new PolinomulBernstein(10, [0M, 1], [1M, (decimal)Math.E],
                             x => (decimal)Math.Pow(Math.E, (double)x));
-
             polinom.CalcularePuncte();
+
+            DeseneazaSchita();
             DeseneazaGrafic(new Pen(Color.Green, 3), polinom.u, polinom.F[1]);
-            DeseneazaGrafic(new Pen(Color.Red, 3), polinom.u, polinom.F[2]);
-            DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.F[3]);
-            DeseneazaGrafic(new Pen(Color.Black, 3), polinom.u, polinom.F[4]);
+            DeseneazaGrafic(new Pen(Color.Red, 3), polinom.u, polinom.F[3]);
+            DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.F[7]);
+            DeseneazaGrafic(new Pen(Color.Black, 3), polinom.u, polinom.F[10]);
         }
         private void BernsteinRadical_Click(object sender, EventArgs e) { }
 
