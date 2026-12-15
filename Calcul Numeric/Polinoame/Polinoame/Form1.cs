@@ -136,14 +136,38 @@ namespace Polinoame
         //
         // Regresie
         //
-        private void RegresieDreapta_Click(object sender, EventArgs e) { }
-        private void RegresieParabola_Click(object sender, EventArgs e) { }
+        private void RegresieDreapta_Click(object sender, EventArgs e)
+        {
+            polinom = new DreaptaRegresie(6, [1M, 3, 4, 6, 8, 9], [1M, 2, 4, 4, 5, 3]);
+            polinom.CalcularePuncte();
+
+            DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
+
+        }
+        private void RegresieParabola_Click(object sender, EventArgs e)
+        {
+            polinom = new ParabolaRegresie(6, [1M, 3, 4, 6, 8, 9], [1M, 2, 4, 4, 5, 3]);
+            polinom.CalcularePuncte();
+
+            DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
+        }
 
         //
         // Spline
         //
         private void SplinePoligonal_Click(object sender, EventArgs e) { }
-        private void SplinePatratic_Click(object sender, EventArgs e) { }
+        private void SplinePatratic_Click(object sender, EventArgs e)
+        {
+            polinom = new SplinePatratic(7, [7.5, 10.5, 13, 15.5, 18, 21, 24, 27],
+                                            [130M, 121, 128, 96, 122, 138, 114, 90]);
+            polinom.CalcularePuncte();
+
+            DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
+
+        }
         private void SplineCubic_Click(object sender, EventArgs e) { }
         private void SplineAkima_Click(object sender, EventArgs e) { }
         private void SplinePatraticCubic_Click(object sender, EventArgs e) { }
