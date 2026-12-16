@@ -142,6 +142,7 @@ namespace Polinoame
             polinom.CalcularePuncte();
 
             DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Gray, 11), polinom.x, polinom.y);
             DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
 
         }
@@ -151,20 +152,33 @@ namespace Polinoame
             polinom.CalcularePuncte();
 
             DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Gray, 11), polinom.x, polinom.y);
             DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
         }
 
         //
         // Spline
         //
-        private void SplinePoligonal_Click(object sender, EventArgs e) { }
+        private void SplinePoligonal_Click(object sender, EventArgs e)
+        {
+            // n = 7, x si y au lungimea 8, adica n + 1
+            // n este defapt numarul de subintervale
+            polinom = new SplinePoligonal(7, [7.5M, 10.5M, 13, 15.5M, 18, 21, 24, 27],
+                                             [130M, 121, 128, 96, 122, 138, 114, 90]);
+            polinom.CalcularePuncte();
+
+            DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Gray, 11), polinom.x, polinom.y);
+            DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
+        }
         private void SplinePatratic_Click(object sender, EventArgs e)
         {
-            polinom = new SplinePatratic(7, [7.5, 10.5, 13, 15.5, 18, 21, 24, 27],
+            polinom = new SplinePatratic(7, [7.5M, 10.5M, 13, 15.5M, 18, 21, 24, 27],
                                             [130M, 121, 128, 96, 122, 138, 114, 90]);
             polinom.CalcularePuncte();
 
             DeseneazaSchita();
+            DeseneazaGrafic(new Pen(Color.Gray, 11), polinom.x, polinom.y);
             DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
 
         }
