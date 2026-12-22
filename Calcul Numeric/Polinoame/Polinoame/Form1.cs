@@ -168,6 +168,7 @@ namespace Polinoame
             polinom.CalcularePuncte();
 
             DeseneazaSchita();
+            // Daca folosim "DeseneazaGrafic" folosind x si y, vom vedea si punctele originale desenate pe grafic
             DeseneazaGrafic(new Pen(Color.Gray, 11), polinom.x, polinom.y);
             DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
         }
@@ -180,12 +181,27 @@ namespace Polinoame
             DeseneazaSchita();
             DeseneazaGrafic(new Pen(Color.Gray, 11), polinom.x, polinom.y);
             DeseneazaGrafic(new Pen(Color.Blue, 3), polinom.u, polinom.f);
-
         }
         private void SplineCubic_Click(object sender, EventArgs e) { }
         private void SplineAkima_Click(object sender, EventArgs e) { }
         private void SplinePatraticCubic_Click(object sender, EventArgs e) { }
         private void SplineCubicAkima_Click(object sender, EventArgs e) { }
-        private void SplineToate_Click(object sender, EventArgs e) { }
+        private void SplineToate_Click(object sender, EventArgs e)
+        {
+            // incepem cu patraticul pentru a desena schita corect
+            polinom = new SplinePatratic(7, [7.5M, 10.5M, 13, 15.5M, 18, 21, 24, 27],
+                                            [130M, 121, 128, 96, 122, 138, 114, 90]);
+            polinom.CalcularePuncte();
+            DeseneazaSchita();
+            // Daca folosim "DeseneazaGrafic" folosind x si y, vom vedea si punctele originale desenate pe grafic
+            DeseneazaGrafic(new Pen(Color.Gray, 11), polinom.x, polinom.y);
+            DeseneazaGrafic(new Pen(Color.Red, 3), polinom.u, polinom.f);
+
+            // Pentru fiecare din restul, desenam doar un grafic
+            polinom = new SplinePoligonal(7, [7.5M, 10.5M, 13, 15.5M, 18, 21, 24, 27],
+                                             [130M, 121, 128, 96, 122, 138, 114, 90]);
+            polinom.CalcularePuncte();
+            DeseneazaGrafic(new Pen(Color.Green, 3), polinom.u, polinom.f);
+        }
     }
 }

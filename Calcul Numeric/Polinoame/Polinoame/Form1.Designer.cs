@@ -152,18 +152,18 @@
             // 
             // NewtonAleatoriu
             // 
-            this.NewtonAleatoriu.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            this.NewtonAleatoriu.BackColor = Color.DarkOrchid;
-            this.NewtonAleatoriu.Font = new Font("Comic Sans MS", 12F, FontStyle.Bold);
-            this.NewtonAleatoriu.ForeColor = Color.White;
-            this.NewtonAleatoriu.Location = new Point(1282, 205);
-            this.NewtonAleatoriu.Margin = new Padding(4);
-            this.NewtonAleatoriu.Name = "NewtonAleatoriu";
-            this.NewtonAleatoriu.Size = new Size(205, 40);
-            this.NewtonAleatoriu.TabIndex = 7;
-            this.NewtonAleatoriu.Text = "Functie Aleatorie";
-            this.NewtonAleatoriu.UseVisualStyleBackColor = false;
-            this.NewtonAleatoriu.Click += NewtonAleatoriu_Click;
+            NewtonAleatoriu.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            NewtonAleatoriu.BackColor = Color.DarkOrchid;
+            NewtonAleatoriu.Font = new Font("Comic Sans MS", 12F, FontStyle.Bold);
+            NewtonAleatoriu.ForeColor = Color.White;
+            NewtonAleatoriu.Location = new Point(1282, 205);
+            NewtonAleatoriu.Margin = new Padding(4);
+            NewtonAleatoriu.Name = "NewtonAleatoriu";
+            NewtonAleatoriu.Size = new Size(205, 40);
+            NewtonAleatoriu.TabIndex = 7;
+            NewtonAleatoriu.Text = "Functie Aleatorie";
+            NewtonAleatoriu.UseVisualStyleBackColor = false;
+            NewtonAleatoriu.Click += NewtonAleatoriu_Click;
             // 
             // label3
             // 
@@ -219,21 +219,6 @@
             label4.TabIndex = 11;
             label4.Text = "Polinomul Bernstein:";
             // 
-            // BernsteinELaX
-            // 
-            BernsteinELaX.Anchor = AnchorStyles.Top | AnchorStyles.Right;
-            BernsteinELaX.BackColor = Color.ForestGreen;
-            BernsteinELaX.Font = new Font("Comic Sans MS", 12F, FontStyle.Bold);
-            BernsteinELaX.ForeColor = Color.White;
-            BernsteinELaX.Location = new Point(1282, 352);
-            BernsteinELaX.Margin = new Padding(4);
-            BernsteinELaX.Name = "BernsteinELaX";
-            BernsteinELaX.Size = new Size(205, 40);
-            BernsteinELaX.TabIndex = 12;
-            BernsteinELaX.Text = "e^x";
-            BernsteinELaX.UseVisualStyleBackColor = false;
-            BernsteinELaX.Click += BernsteinELaX_Click;
-            // 
             // BernsteinRadical
             // 
             BernsteinRadical.Anchor = AnchorStyles.Top | AnchorStyles.Right;
@@ -248,6 +233,21 @@
             BernsteinRadical.Text = "1 + Radical";
             BernsteinRadical.UseVisualStyleBackColor = false;
             BernsteinRadical.Click += BernsteinRadical_Click;
+            // 
+            // BernsteinELaX
+            // 
+            BernsteinELaX.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            BernsteinELaX.BackColor = Color.ForestGreen;
+            BernsteinELaX.Font = new Font("Comic Sans MS", 12F, FontStyle.Bold);
+            BernsteinELaX.ForeColor = Color.White;
+            BernsteinELaX.Location = new Point(1282, 352);
+            BernsteinELaX.Margin = new Padding(4);
+            BernsteinELaX.Name = "BernsteinELaX";
+            BernsteinELaX.Size = new Size(205, 40);
+            BernsteinELaX.TabIndex = 12;
+            BernsteinELaX.Text = "e^x";
+            BernsteinELaX.UseVisualStyleBackColor = false;
+            BernsteinELaX.Click += BernsteinELaX_Click;
             // 
             // label5
             // 
@@ -376,7 +376,7 @@
             SplinePatraticCubic.TabIndex = 22;
             SplinePatraticCubic.Text = "Toate";
             SplinePatraticCubic.UseVisualStyleBackColor = false;
-            SplinePatraticCubic.Click += SplinePatraticCubic_Click;
+            SplinePatraticCubic.Click += SplineToate_Click;
             // 
             // SplineCubicAkima
             // 
@@ -391,7 +391,7 @@
             SplineCubicAkima.TabIndex = 23;
             SplineCubicAkima.Text = "Patratic si Cubic";
             SplineCubicAkima.UseVisualStyleBackColor = false;
-            SplineCubicAkima.Click += SplineCubicAkima_Click;
+            SplineCubicAkima.Click += SplinePatraticCubic_Click;
             // 
             // SplineToate
             // 
@@ -406,7 +406,7 @@
             SplineToate.TabIndex = 24;
             SplineToate.Text = "Cubic si Akima";
             SplineToate.UseVisualStyleBackColor = false;
-            SplineToate.Click += SplineToate_Click;
+            SplineToate.Click += SplineCubicAkima_Click;
             // 
             // Form1
             // 
